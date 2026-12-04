@@ -28,6 +28,7 @@ app_license = "mit"
 # page_js = {"page" : "public/js/file.js"}
 
 # include js in doctype views
+doctype_js = {"Repost Item Valuation": "public/js/repost_item_valuation.js"}
 # doctype_js = {"doctype" : "public/js/doctype.js"}
 # doctype_list_js = {"doctype" : "public/js/doctype_list.js"}
 # doctype_tree_js = {"doctype" : "public/js/doctype_tree.js"}
@@ -158,6 +159,11 @@ app_license = "mit"
 
 # Overriding Methods
 # ------------------------------
+
+override_whitelisted_methods = {
+	"erpnext.stock.doctype.repost_item_valuation.repost_item_valuation.execute_repost_item_valuation": "fuelbuddy_dubai.api.repost.execute_repost_item_valuation",
+}
+
 #
 # override_whitelisted_methods = {
 # 	"frappe.desk.doctype.event.event.get_events": "fuelbuddy_dubai.event.get_events"
